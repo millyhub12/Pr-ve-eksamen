@@ -1,0 +1,30 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #eeeeee;
+  padding: 30px;
+}
+
+h1 {
+  color: darkgreen;
+}
+
+input {
+  padding: 10px;
+}
+
+button {
+  background: darkgreen;
+  color: white;
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+section {
+  background: white;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 5px;
+}
